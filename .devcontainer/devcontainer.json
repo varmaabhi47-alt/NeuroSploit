@@ -10,9 +10,6 @@
       "visibility": "private"
     }
   },
-  "remoteEnv": {
-    "PATH": "${containerEnv:PATH}:${localEnv:HOME}/.local/bin"
-  },
   "customizations": {
     "vscode": {
       "extensions": [
